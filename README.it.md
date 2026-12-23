@@ -2,7 +2,7 @@
 
 <h1 align="center">Fontivago</h1>
 
-<p align="center"><a href="README.md">English</a> · <b>Italiano</b></p>
+<p align="center"><a href="README.md">English</a> · <b>Italiano</b> · <a href="https://fontivago.tomita.it/it/">Sito</a></p>
 
 <p align="center">Le fontanelle più vicine, ovunque tu sia: a piedi, in escursione o in bicicletta.</p>
 
@@ -11,7 +11,8 @@ dice quanto sono lontane e porta a quella che si tocca, con Google Maps o con un
 di [OpenStreetMap](https://www.openstreetmap.org), la mappa libera fatta dai suoi utenti: dall'app si può anche migliorarla.
 
 Parla inglese e italiano, secondo la lingua del telefono. Non è ancora sul Play Store per tutti: per ora si
-[compila e si installa](#compilare-e-installare) da un PC.
+[compila e si installa](#compilare-e-installare) da un PC. Altro sul sito:
+[fontivago.tomita.it](https://fontivago.tomita.it/it/).
 
 | Le più vicine | Quando si coprono | La pagina di una fontanella | Segnalare un problema | Aggiungerne una |
 |---|---|---|---|---|

@@ -2,7 +2,7 @@
 
 <h1 align="center">Fontivago</h1>
 
-<p align="center"><b>English</b> · <a href="README.it.md">Italiano</a></p>
+<p align="center"><b>English</b> · <a href="README.it.md">Italiano</a> · <a href="https://fontivago.tomita.it">Website</a></p>
 
 <p align="center">The nearest drinking fountains, wherever you are: on foot, on a hike or on a bike.</p>
 
@@ -11,7 +11,8 @@ away they are and takes you to the one you tap, with Google Maps or a Garmin bik
 [OpenStreetMap](https://www.openstreetmap.org), the free map made by its users, and you can improve it from the app too.
 
 It speaks English and Italian, following the phone's language. It is not publicly on Google Play yet: for now you
-[build and install it](#building-and-installing) from a PC.
+[build and install it](#building-and-installing) from a PC. More on the website:
+[fontivago.tomita.it](https://fontivago.tomita.it).
 
 | The nearest ones | When they overlap | A fountain's page | Reporting a problem | Adding a missing one |
 |---|---|---|---|---|
