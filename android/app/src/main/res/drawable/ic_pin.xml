@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pin of the "New fountain" page: the tip at the bottom centre marks the exact point. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp" android:height="56dp" android:viewportWidth="56" android:viewportHeight="56">
+    <path android:fillColor="@color/drop_nearest" android:strokeColor="#FFFFFFFF" android:strokeWidth="3"
+        android:strokeLineJoin="round"
+        android:pathData="M28,55C25,43 12,34 12,20A16,16 0,0 1,44 20C44,34 31,43 28,55Z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M28,10C31,15 35,18 35,23A7,7 0,0 1,21 23C21,18 25,15 28,10Z" />
+</vector>

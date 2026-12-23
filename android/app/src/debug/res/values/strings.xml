@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Name of the test app, the one built for development: on the phone it sits next to the Play Store one and must be told
+     apart. -->
+<resources>
+    <string name="app_name">Fontivago prova</string>
+</resources>

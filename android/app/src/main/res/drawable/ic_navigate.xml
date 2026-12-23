@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Navigation arrow of the "Take me to the nearest" button, on the widget. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="26dp" android:height="26dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="@color/on_accent" android:pathData="M12,2.5L19.5,20.5L12,16.8L4.5,20.5Z" />
+</vector>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app's texts in Italian. The keys and their comments are in values/strings.xml (English, the fallback language):
+     every key must exist in both files, as TranslationsTest checks. -->
+<resources>
+    <string name="locating">Cerco la posizione…</string>
+    <string name="downloading">Scarico le fontanelle della zona…</string>
+    <string name="download_failed">Non riesco a scaricare le fontanelle: riprovo fra poco.</string>
+    <string name="no_fountains">Nessuna fontanella segnata in questa zona.</string>
+    <string name="nearest">La più vicina: %1$s</string>
+    <string name="tap_a_drop">In linea d\'aria. Tocca una goccia.</string>
+    <string name="downloading_surroundings">In linea d\'aria. Scarico i dintorni: %1$d di 9.</string>
+    <string name="my_location">La mia posizione</string>
+    <string name="location_permission_needed">Serve la posizione precisa per trovare le fontanelle vicine.</string>
+    <string name="open_settings">Apri le impostazioni</string>
+    <string name="back">Torna indietro</string>
+    <string name="settings">Impostazioni</string>
+    <string name="how_many">Quante fontanelle mostrare</string>
+    <string name="how_many_explanation">Le più vicine si vedono come gocce grandi, e la mappa si allarga quanto basta per farle stare tutte. Meno sono, più la mappa è ravvicinata.</string>
+    <string name="straight_line_distance">A %1$s in linea d\'aria</string>
+    <string name="navigate_google">Naviga con Google</string>
+    <string name="navigate_garmin">Naviga con Garmin</string>
+    <string name="no_garmin">Garmin Connect non è installata, o non accetta posizioni.</string>
+    <string name="no_maps_app">Nessuna app di mappe installata.</string>
+
+    <string name="kind_spring">Sorgente</string>
+    <string name="kind_well">Pozzo</string>
+    <string name="kind_fountain">Fontana</string>
+    <string name="kind_tap">Rubinetto</string>
+    <string name="kind_drinking_fountain">Fontanella</string>
+    <string name="info_drinkable_maybe">Acqua forse potabile: a tuo rischio</string>
+    <string name="info_drinkable_tested">Acqua potabile e controllata</string>
+    <string name="info_not_tested">Acqua non controllata</string>
+    <string name="info_drinkable">Acqua potabile</string>
+    <string name="info_bottle_yes">La borraccia si riempie bene</string>
+    <string name="info_bottle_no">La borraccia non ci sta</string>
+    <string name="info_fee">A pagamento</string>
+    <string name="info_indoor">Dentro un edificio</string>
+    <string name="info_quoted">«%1$s»</string>
+    <string name="info_nothing_else">OpenStreetMap non dice altro</string>
+    <string name="info_all_year">Aperta tutto l\'anno</string>
+    <string name="info_seasonal">Non è aperta tutto l\'anno</string>
+    <string name="info_open_in">Aperta in %1$s</string>
+    <string name="list_and">\u0020e\u0020</string>
+    <string name="season_spring">primavera</string>
+    <string name="season_summer">estate</string>
+    <string name="season_autumn">autunno</string>
+    <string name="season_winter">inverno</string>
+    <string name="info_always_open">Accessibile a ogni ora</string>
+    <string name="info_closed">Segnata come chiusa</string>
+    <string name="info_sunrise_sunset">Accessibile dall\'alba al tramonto</string>
+    <string name="info_hours">Orari: %1$s</string>
+    <string name="info_checked">Controllata sul posto: %1$s</string>
+
+    <string name="report_problem">Cosa non va?</string>
+    <string name="report_something_else">Oppure segnala un\'altra cosa:</string>
+    <string name="problem_no_water">Non esce acqua</string>
+    <string name="problem_no_water_note">La fontanella segnata qui non eroga acqua.</string>
+    <string name="problem_closed_in_winter">Chiusa d\'inverno</string>
+    <string name="problem_closed_in_winter_note">La fontanella segnata qui è chiusa d\'inverno: è stagionale.</string>
+    <string name="problem_does_not_exist">Non esiste</string>
+    <string name="problem_does_not_exist_note">Sul posto non c\'è nessuna fontanella.</string>
+    <string name="problem_moved">È in un altro punto</string>
+    <string name="problem_moved_note">La fontanella non è dove è segnata: si trova qui.</string>
+    <string name="problem_not_drinkable">Acqua non potabile</string>
+    <string name="problem_not_drinkable_note">Sul posto un cartello dice che l\'acqua non è potabile.</string>
+    <string name="problem_not_accessible">Non accessibile</string>
+    <string name="problem_not_accessible_note">La fontanella è in un\'area privata o chiusa al pubblico.</string>
+    <string name="problem_other">Altro…</string>
+    <string name="report_summary">Segnalata da te il %1$s: %2$s</string>
+    <string name="report_summary_pending">Segnalata da te il %1$s: %2$s (nota ancora da inviare)</string>
+    <string name="report_own_note">nota libera</string>
+    <string name="report_footer">Visto sul posto il %1$s. Elemento: %2$s\nInviata con Fontivago</string>
+    <string name="cancel_report">Rimetti fra le più vicine</string>
+    <string name="report_cancelled">Segnalazione tolta.</string>
+    <string name="report_cancelled_note_stays">Segnalazione tolta qui. La nota su OpenStreetMap resta.</string>
+    <string name="your_note">La tua nota</string>
+    <string name="note_hint">Scrivi cosa hai visto</string>
+    <string name="note_is_public">La nota è pubblica su OpenStreetMap, non si può cancellare e porta il tuo nome utente.</string>
+    <string name="note_at_your_location">La nota va nel punto in cui sei adesso (precisione: %1$d m).</string>
+    <string name="location_not_found">Posizione non trovata: torna indietro e riprova.</string>
+    <string name="send">Invia</string>
+    <string name="note_sent">Nota inviata a OpenStreetMap.</string>
+    <string name="note_postponed">Nota non ancora inviata: riparte alla prossima apertura dell\'app.</string>
+    <string name="note_needs_sign_in">Nota in attesa: collega OpenStreetMap dalle impostazioni.</string>
+    <string name="sign_in_succeeded">Collegato a OpenStreetMap.</string>
+    <string name="sign_in_failed">Collegamento a OpenStreetMap non riuscito.</string>
+    <string name="no_browser">Nessun browser installato.</string>
+    <string name="osm_connected">Collegato.</string>
+    <string name="osm_connected_as">Collegato come %1$s.</string>
+    <string name="osm_reconnect">Per aggiungere fontanelle scollega e ricollega: serve un permesso in più.</string>
+    <string name="osm_disconnected">Serve per segnalare le fontanelle che non vanno e aggiungere quelle che mancano. Si entra dal browser, una volta sola.</string>
+    <plurals name="notes_pending">
+        <item quantity="one">%1$d nota ancora da inviare.</item>
+        <item quantity="many">%1$d note ancora da inviare.</item>
+        <item quantity="other">%1$d note ancora da inviare.</item>
+    </plurals>
+    <plurals name="fountains_pending">
+        <item quantity="one">%1$d fontanella ancora da inviare.</item>
+        <item quantity="many">%1$d fontanelle ancora da inviare.</item>
+        <item quantity="other">%1$d fontanelle ancora da inviare.</item>
+    </plurals>
+    <string name="connect">Collega</string>
+    <string name="disconnect">Scollega</string>
+    <string name="privacy">Privacy</string>
+    <string name="read_privacy_policy">Leggi l\'informativa</string>
+    <string name="version">Versione %1$s</string>
+
+    <string name="fountain_list">Elenco delle fontanelle</string>
+    <string name="list_updated_on">Aggiornato il %1$s. Si rinnova da solo ogni 7 giorni.</string>
+    <string name="list_updating">Aggiornamento in corso: servono la rete e qualche minuto.</string>
+    <string name="list_error">Il servizio non risponde. Si riprova da soli tornando alla mappa.</string>
+    <string name="update_now">Aggiorna adesso</string>
+
+    <string name="new_fountain">Nuova fontanella</string>
+    <string name="move_map">Sposta la mappa finché la punta sta sulla fontanella.</string>
+    <string name="already_nearby">Attenzione: ce n\'è già una a %1$d m. Aggiungila solo se è un\'altra.</string>
+    <string name="ask_open_in_winter">Aperta d\'inverno?</string>
+    <string name="ask_bottle_fits">La borraccia ci sta?</string>
+    <string name="yes">Sì</string>
+    <string name="no">No</string>
+    <string name="dont_know">Non so</string>
+    <string name="add_to_map">Aggiungi alla mappa</string>
+    <string name="addition_is_public">Va sulla mappa pubblica con il tuo nome utente.</string>
+    <string name="fountain_added">Fontanella aggiunta a OpenStreetMap. Grazie!</string>
+    <string name="fountain_already_there">Era già sulla mappa: non ho aggiunto un doppione.</string>
+    <string name="fountain_postponed">Fontanella non ancora inviata: riparte alla prossima apertura dell\'app.</string>
+    <string name="fountain_needs_sign_in">Fontanella in attesa: collega OpenStreetMap dalle impostazioni.</string>
+    <string name="added_not_sent">Aggiunta da te, ancora da inviare</string>
+    <string name="discard">Scarta</string>
+
+    <string name="widget_description">Le tre fontanelle più vicine, e un tocco per farsi portare.</string>
+    <string name="widget_from_where_you_were">Da dov\'eri alle %1$s</string>
+    <string name="widget_take_me">Portami alla più vicina</string>
+    <string name="widget_show_me"><u>Mostrami le tre più vicine</u></string>
+    <string name="widget_search_again">Cerca di nuovo</string>
+    <string name="widget_take_me_there">%1$s, %2$s: portami lì</string>
+    <string name="widget_location_off">La posizione del telefono è spenta: accendila e riprova.</string>
+    <string name="widget_no_location">Posizione non trovata: riprova fra poco.</string>
+    <string-array name="directions">
+        <item>nord</item>
+        <item>nord-est</item>
+        <item>est</item>
+        <item>sud-est</item>
+        <item>sud</item>
+        <item>sud-ovest</item>
+        <item>ovest</item>
+        <item>nord-ovest</item>
+    </string-array>
+</resources>

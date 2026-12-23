@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Colours of the dark theme: same names as values/colors.xml. -->
+<resources>
+    <color name="background">#FF0E1722</color>
+    <color name="text">#FFE8EDF2</color>
+    <color name="text_secondary">#FF9AA6B2</color>
+    <color name="warning">#FFFF9D4D</color>
+    <color name="secondary">#FF2A3A4B</color>
+    <color name="accent">#FFFFB627</color>
+    <color name="on_accent">#FF16263A</color>
+</resources>

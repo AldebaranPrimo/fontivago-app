@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fontivago's manifest. The location is needed only while a screen is open: no service and no extra permission.
+     INTERNET is for the map background, downloading the fountains, sending notes and adding fountains. The background
+     provider sees which areas are being looked at; the fountain provider only sees which box of about 55 km by 40 you are
+     in.
+     allowBackup off: the data is downloaded again, there is nothing to save elsewhere.
+     MainActivity and Widget are referenced by the launcher and by the widgets already placed: do not rename them. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application android:label="@string/app_name" android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher" android:theme="@style/AppTheme" android:allowBackup="false">
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTop"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".FountainActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".SettingsActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".AddFountainActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ReportActivity" android:exported="false" android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+        <!-- The widget and the panel it opens with a tap to read the location. The panel has a task of its own: when it
+             closes you go back to the phone's home screen, not to the app, and it does not stay among the recent apps. -->
+        <receiver android:name=".Widget" android:exported="false" android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget" />
+        </receiver>
+        <activity android:name=".WidgetSearchActivity" android:exported="false" android:theme="@style/AppTheme.Panel"
+            android:taskAffinity="" android:excludeFromRecents="true" android:noHistory="true" />
+        <!-- The OpenStreetMap website reopens the app here, with fontivago://osm. Any web page can do that: this is why
+             OsmAuth accepts only the return that answers its own request. -->
+        <activity android:name=".OsmCallbackActivity" android:exported="true" android:noHistory="true"
+            android:excludeFromRecents="true" android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="fontivago" android:host="osm" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

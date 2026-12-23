@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The widget, in two versions that Widget.java switches between: the list of the three nearest, with the time of the
+     search and the arrow to run it again, and the "Take me to the nearest" button with "Show me the three nearest"
+     underneath. As written here it is the version with the button, which also shows in the preview. The colours are the
+     app's, light or dark like the phone. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@drawable/bg_widget" android:clipToOutline="true"
+    android:padding="10dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="40dp"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <ImageView android:layout_width="30dp" android:layout_height="30dp" android:src="@mipmap/ic_launcher"
+            android:importantForAccessibility="no" />
+        <TextView android:id="@+id/title" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginStart="10dp" android:text="@string/app_name"
+            android:textSize="16sp" android:textStyle="bold" android:textColor="@color/text" android:maxLines="1"
+            android:ellipsize="end" />
+        <ImageView android:id="@+id/search_again" android:layout_width="40dp" android:layout_height="40dp"
+            android:background="@drawable/bg_round" android:src="@drawable/ic_refresh" android:scaleType="center"
+            android:contentDescription="@string/widget_search_again" android:visibility="gone" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/tiles" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:layout_marginTop="8dp" android:orientation="horizontal"
+        android:baselineAligned="false" android:visibility="gone">
+        <LinearLayout android:id="@+id/tile_1" android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:background="@drawable/bg_tile"
+            android:orientation="vertical" android:gravity="center" android:padding="4dp">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_drop_nearest"
+                android:importantForAccessibility="no" />
+            <TextView android:id="@+id/distance_1" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textSize="22sp" android:textStyle="bold"
+                android:textColor="@color/text" android:maxLines="1" />
+            <TextView android:id="@+id/direction_1" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textSize="14sp"
+                android:textColor="@color/text_secondary" android:maxLines="1" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/tile_2" android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:layout_marginStart="6dp" android:background="@drawable/bg_tile"
+            android:orientation="vertical" android:gravity="center" android:padding="4dp">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_drop"
+                android:importantForAccessibility="no" />
+            <TextView android:id="@+id/distance_2" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textSize="22sp" android:textStyle="bold"
+                android:textColor="@color/text" android:maxLines="1" />
+            <TextView android:id="@+id/direction_2" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textSize="14sp"
+                android:textColor="@color/text_secondary" android:maxLines="1" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/tile_3" android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:layout_marginStart="6dp" android:background="@drawable/bg_tile"
+            android:orientation="vertical" android:gravity="center" android:padding="4dp">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_drop"
+                android:importantForAccessibility="no" />
+            <TextView android:id="@+id/distance_3" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textSize="22sp" android:textStyle="bold"
+                android:textColor="@color/text" android:maxLines="1" />
+            <TextView android:id="@+id/direction_3" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textSize="14sp"
+                android:textColor="@color/text_secondary" android:maxLines="1" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView android:id="@+id/none" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:gravity="center" android:text="@string/no_fountains" android:textSize="16sp"
+        android:textColor="@color/text" android:visibility="gone" />
+
+    <LinearLayout android:id="@+id/buttons" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="vertical">
+        <LinearLayout android:id="@+id/take_me" android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:layout_marginTop="8dp" android:background="@drawable/bg_button"
+            android:orientation="horizontal" android:gravity="center" android:paddingStart="16dp"
+            android:paddingEnd="16dp">
+            <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_navigate"
+                android:importantForAccessibility="no" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginStart="10dp" android:text="@string/widget_take_me" android:textSize="20sp"
+                android:textStyle="bold" android:textColor="@color/on_accent" android:maxLines="1"
+                android:ellipsize="end" />
+        </LinearLayout>
+        <TextView android:id="@+id/show_me" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center" android:paddingTop="6dp" android:paddingBottom="2dp"
+            android:text="@string/widget_show_me" android:textSize="15sp" android:textColor="@color/text" />
+    </LinearLayout>
+</LinearLayout>

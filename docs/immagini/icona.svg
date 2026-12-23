@@ -1,0 +1,12 @@
+<!-- The app icon for the GitHub page: same drawing and colours as ic_launcher_foreground.xml. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="288" height="288" role="img" aria-label="Fontivago icon">
+  <rect x="18" y="18" width="72" height="72" rx="16" fill="#ffb627"/>
+  <g transform="translate(54 54) scale(.88) translate(-54 -54)" fill="#16263a">
+    <circle cx="47" cy="29" r="4"/>
+    <path d="M32 44C32 36 40 32 47 32S62 36 62 44Z"/>
+    <path d="M37 47H57V74H37Z"/>
+    <rect x="31" y="76" width="50" height="7" rx="2.5"/>
+    <path d="M56 53H64C70 53 72 56 72 60" fill="none" stroke="#16263a" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M72 63.7C73.8 66.8 76.5 68.6 76.5 71.3A4.5 4.5 0 0 1 67.5 71.3C67.5 68.6 70.2 66.8 72 63.7Z" fill="#1483d8"/>
+  </g>
+</svg>

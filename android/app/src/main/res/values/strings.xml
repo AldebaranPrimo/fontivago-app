@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app's texts in British English, the fallback language for any phone not set to a translated language. Written
+     to sound natural, never translated word for word. The Italian ones are in values-it/strings.xml: every key must exist
+     in both files, as TranslationsTest checks. Apostrophes are typographic (’) so they need no escaping. -->
+<resources>
+    <string name="app_name" translatable="false">Fontivago</string>
+    <string name="locating">Finding your location…</string>
+    <string name="downloading">Loading drinking fountains nearby…</string>
+    <string name="download_failed">Can’t load the fountains right now. Will try again shortly.</string>
+    <string name="no_fountains">No drinking fountains mapped in this area.</string>
+    <!-- %1$s: straight-line distance, for example "320 m" -->
+    <string name="nearest">Nearest: %1$s</string>
+    <string name="tap_a_drop">As the crow flies. Tap a drop for details.</string>
+    <!-- %1$d: cells present on the phone, out of nine; shown until they are all there -->
+    <string name="downloading_surroundings">As the crow flies. Loading the surrounding area: %1$d of 9.</string>
+    <!-- Re-centres the map. It is the name Google gives the same button ("La mia posizione" in Italian). -->
+    <string name="my_location">My location</string>
+    <string name="location_permission_needed">Fontivago needs your precise location to find the drinking fountains near you.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="back">Back</string>
+    <string name="settings">Settings</string>
+    <string name="how_many">How many fountains to show</string>
+    <string name="how_many_explanation">The nearest ones appear as large drops, and the map zooms out just enough to fit them all in. The fewer you choose, the more the map zooms in.</string>
+    <!-- %1$s: distance, for example "320 m" -->
+    <string name="straight_line_distance">%1$s away as the crow flies</string>
+    <string name="navigate_google">Navigate with Google</string>
+    <string name="navigate_garmin">Navigate with Garmin</string>
+    <string name="no_garmin">Garmin Connect isn’t installed, or doesn’t accept locations.</string>
+    <string name="no_maps_app">No maps app installed.</string>
+
+    <!-- A fountain's page (FountainInfo.java): its title when it has no name, then one line per thing OpenStreetMap
+         knows about it. "Drinking fountain" because in Britain a plain "fountain" is an ornamental one. -->
+    <string name="kind_spring">Spring</string>
+    <string name="kind_well">Well</string>
+    <string name="kind_fountain">Fountain</string>
+    <string name="kind_tap">Tap</string>
+    <string name="kind_drinking_fountain">Drinking fountain</string>
+    <string name="info_drinkable_maybe">Water may be drinkable: at your own risk</string>
+    <string name="info_drinkable_tested">Drinking water, officially tested</string>
+    <string name="info_not_tested">Water not officially tested</string>
+    <string name="info_drinkable">Drinking water</string>
+    <string name="info_bottle_yes">Easy to fill a bottle</string>
+    <string name="info_bottle_no">A bottle won’t fit</string>
+    <string name="info_fee">There’s a charge</string>
+    <string name="info_indoor">Indoors</string>
+    <!-- %1$s: a description written by OpenStreetMap volunteers, shown as it is -->
+    <string name="info_quoted">“%1$s”</string>
+    <string name="info_nothing_else">OpenStreetMap has no other details</string>
+    <string name="info_all_year">Open all year round</string>
+    <string name="info_seasonal">Not open all year round</string>
+    <!-- %1$s: one or more seasons separated by commas, for example "spring, summer, autumn" -->
+    <string name="info_open_in">Open in %1$s</string>
+    <!-- Placed before the last season of a list: "spring, summer and autumn". \u0020 keeps the spaces. -->
+    <string name="list_and">\u0020and\u0020</string>
+    <string name="season_spring">spring</string>
+    <string name="season_summer">summer</string>
+    <string name="season_autumn">autumn</string>
+    <string name="season_winter">winter</string>
+    <string name="info_always_open">Open 24 hours a day</string>
+    <string name="info_closed">Marked as closed</string>
+    <string name="info_sunrise_sunset">Open from sunrise to sunset</string>
+    <!-- %1$s: opening hours in OpenStreetMap's own notation, for example "Mo-Fr 08:00-18:00" -->
+    <string name="info_hours">Opening hours: %1$s</string>
+    <!-- %1$s: a date, for example "28/04/2024", or a partial one such as "2024-05" -->
+    <string name="info_checked">Last checked on site: %1$s</string>
+
+    <!-- Reports to OpenStreetMap (Report.java). Each problem has its label in the list and the opening of the note, which
+         can be edited before sending. Notes are read by volunteers, often local: they go in the phone's language. -->
+    <string name="report_problem">What’s wrong?</string>
+    <string name="report_something_else">Or report something else:</string>
+    <string name="problem_no_water">No water</string>
+    <string name="problem_no_water_note">The drinking fountain mapped here isn’t working: no water comes out.</string>
+    <string name="problem_closed_in_winter">Closed in winter</string>
+    <string name="problem_closed_in_winter_note">The drinking fountain mapped here is turned off in winter: it’s seasonal.</string>
+    <string name="problem_does_not_exist">Doesn’t exist</string>
+    <string name="problem_does_not_exist_note">There’s no drinking fountain here.</string>
+    <string name="problem_moved">It’s somewhere else</string>
+    <string name="problem_moved_note">The drinking fountain isn’t where it’s mapped: it’s here.</string>
+    <string name="problem_not_drinkable">Not safe to drink</string>
+    <string name="problem_not_drinkable_note">A sign here says the water isn’t safe to drink.</string>
+    <string name="problem_not_accessible">No public access</string>
+    <string name="problem_not_accessible_note">The drinking fountain is on private land or in an area closed to the public.</string>
+    <string name="problem_other">Something else…</string>
+    <!-- %1$s: date of the report, %2$s: the problem's label in lower case, or report_own_note -->
+    <string name="report_summary">You reported this on %1$s: %2$s</string>
+    <string name="report_summary_pending">You reported this on %1$s: %2$s (note not sent yet)</string>
+    <string name="report_own_note">a note of your own</string>
+    <!-- Added at the end of every note, after a blank line. %1$s: date, %2$s: link to the element on OpenStreetMap -->
+    <string name="report_footer">Seen in person on %1$s. Element: %2$s\nSent with Fontivago</string>
+    <string name="cancel_report">Add back to the nearest</string>
+    <string name="report_cancelled">Report removed.</string>
+    <string name="report_cancelled_note_stays">Report removed from this phone. The note on OpenStreetMap stays.</string>
+    <string name="your_note">Your note</string>
+    <string name="note_hint">Describe what you saw</string>
+    <string name="note_is_public">The note is public on OpenStreetMap, can’t be deleted and shows your username.</string>
+    <!-- %1$d: accuracy of the location, in metres -->
+    <string name="note_at_your_location">The note will be placed where you are now (accurate to %1$d m).</string>
+    <string name="location_not_found">Location not found. Go back and try again.</string>
+    <string name="send">Send</string>
+    <string name="note_sent">Note sent to OpenStreetMap.</string>
+    <string name="note_postponed">Note not sent yet: it’ll be sent the next time you open the app.</string>
+    <string name="note_needs_sign_in">Note waiting: connect to OpenStreetMap in Settings.</string>
+    <string name="sign_in_succeeded">Connected to OpenStreetMap.</string>
+    <string name="sign_in_failed">Couldn’t connect to OpenStreetMap.</string>
+    <string name="no_browser">No web browser installed.</string>
+    <string name="osm" translatable="false">OpenStreetMap</string>
+    <string name="osm_connected">Connected.</string>
+    <!-- %1$s: the user's name on OpenStreetMap -->
+    <string name="osm_connected_as">Connected as %1$s.</string>
+    <string name="osm_reconnect">To add fountains, disconnect and connect again: one more permission is needed.</string>
+    <string name="osm_disconnected">Needed to report problems with fountains and to add missing ones. You sign in once, in your browser.</string>
+    <plurals name="notes_pending">
+        <item quantity="one">%1$d note waiting to be sent.</item>
+        <item quantity="other">%1$d notes waiting to be sent.</item>
+    </plurals>
+    <plurals name="fountains_pending">
+        <item quantity="one">%1$d fountain waiting to be sent.</item>
+        <item quantity="other">%1$d fountains waiting to be sent.</item>
+    </plurals>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="privacy">Privacy</string>
+    <string name="read_privacy_policy">Read the privacy policy</string>
+    <string name="version">Version %1$s</string>
+
+    <!-- The fountain list, in the settings. %1$s: date, for example "15/12/2026" -->
+    <string name="fountain_list">Fountain list</string>
+    <string name="list_updated_on">Updated on %1$s. Updates automatically every 7 days.</string>
+    <string name="list_updating">Updating: this needs an internet connection and takes a few minutes.</string>
+    <string name="list_error">The service isn’t responding. Fontivago will try again when you go back to the map.</string>
+    <string name="update_now">Update now</string>
+
+    <!-- Adding a fountain. The kinds reuse kind_*; the tags live in AddedFountain.java. -->
+    <string name="new_fountain">New fountain</string>
+    <string name="move_map">Move the map until the pin is on the fountain.</string>
+    <!-- %1$d: distance in metres from the nearest one already on the map -->
+    <string name="already_nearby">Careful: there’s already one %1$d m away. Only add this if it’s a different fountain.</string>
+    <string name="ask_open_in_winter">Open in winter?</string>
+    <string name="ask_bottle_fits">Can you fill a bottle?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="dont_know">Not sure</string>
+    <string name="add_to_map">Add to the map</string>
+    <string name="addition_is_public">It goes on the public map under your username.</string>
+    <string name="fountain_added">Fountain added to OpenStreetMap. Thank you!</string>
+    <string name="fountain_already_there">It was already on the map, so no duplicate was added.</string>
+    <string name="fountain_postponed">Fountain not sent yet: it’ll be sent the next time you open the app.</string>
+    <string name="fountain_needs_sign_in">Fountain waiting: connect to OpenStreetMap in Settings.</string>
+    <string name="added_not_sent">Added by you, not sent yet</string>
+    <string name="discard">Discard</string>
+
+    <!-- Widget: the list of the three nearest and the button. -->
+    <string name="widget_description">The three nearest drinking fountains, one tap away.</string>
+    <!-- %1$s: time of the search, for example "10:42" -->
+    <string name="widget_from_where_you_were">From your location at %1$s</string>
+    <string name="widget_take_me">Take me to the nearest</string>
+    <string name="widget_show_me"><u>Show me the three nearest</u></string>
+    <string name="widget_search_again">Search again</string>
+    <!-- Read out by screen readers. %1$s: distance, %2$s: direction, for example "250 m, north-west" -->
+    <string name="widget_take_me_there">%1$s, %2$s: take me there</string>
+    <string name="widget_location_off">Your phone’s location is off. Turn it on and try again.</string>
+    <string name="widget_no_location">Location not found. Try again shortly.</string>
+    <!-- The eight compass points, clockwise from north: SearchResult.direction gives the position in this list. -->
+    <string-array name="directions">
+        <item>north</item>
+        <item>north-east</item>
+        <item>east</item>
+        <item>south-east</item>
+        <item>south</item>
+        <item>south-west</item>
+        <item>west</item>
+        <item>north-west</item>
+    </string-array>
+</resources>
