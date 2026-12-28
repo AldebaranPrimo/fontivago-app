@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The watch's system theme, black as Wear OS asks, without a title bar. A sideways swipe closes the app, as everywhere
+     on the watch: this is why the map cannot be moved by hand. -->
+<resources>
+    <style name="WatchTheme" parent="android:Theme.DeviceDefault">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

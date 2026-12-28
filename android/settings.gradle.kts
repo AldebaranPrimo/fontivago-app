@@ -1,4 +1,5 @@
-// Fontivago's Android app: a single module, :app. What it does and how to install it: README.md at the repository root.
+// Fontivago's Android apps: :app for the phone and :wear, the test app for the watch, which borrows part of :app's code and
+// texts. What they do and how to install them: README.md at the repository root.
 pluginManagement {
     repositories {
         google()
@@ -14,3 +15,4 @@ dependencyResolutionManagement {
 }
 rootProject.name = "fontivago"
 include(":app")
+include(":wear")

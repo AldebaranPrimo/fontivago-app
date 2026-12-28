@@ -97,6 +97,14 @@ disinstallata. Per vedere da quale server sono arrivate le fontanelle, e gli eve
 Chi pubblica una versione propria deve registrare una sua applicazione su OpenStreetMap (nelle impostazioni del proprio
 account, «OAuth 2 applications», con indirizzo di ritorno `fontivago://osm`) e metterne l'ID cliente in `OsmAuth.java`.
 
+### L'app di prova per l'orologio
+
+Un'app sperimentale per orologi tondi con Wear OS 4 o successivo: solo la mappa con le tre fontanelle più vicine, che
+l'orologio scarica da sé, e un tocco su una goccia avvia Google Maps sull'orologio, in bicicletta. Non parla con il
+telefono. Per compilarla da sola: `./gradlew :wear:assembleDebug`. Sull'orologio si accendono il debug ADB e il debug
+wireless nelle opzioni sviluppatore, poi lo si associa con `adb pair` e `adb connect` e si installa
+`wear/build/outputs/apk/debug/wear-debug.apk`.
+
 ## Traduzioni
 
 I testi dell'app stanno in `android/app/src/main/res/values/strings.xml` (inglese britannico, usato per ogni lingua senza
@@ -113,7 +121,9 @@ apposta, e sono segnati come tali.
 
 ## Com'è fatta
 
-Java, un solo modulo e una sola libreria: MapLibre. La tabella dei file è nel [README inglese](README.md#how-it-is-made).
+Java, due moduli e una sola libreria: MapLibre. `android/app` è l'app del telefono; `android/wear` è l'app di prova per
+l'orologio, che al momento della compilazione prende da `app`, senza cambiarli, mappa, gocce, archivio delle fontanelle,
+calcoli e testi (l'elenco è in `wear/build.gradle.kts`). La tabella dei file è nel [README inglese](README.md#how-it-is-made).
 
 ## Licenza
 

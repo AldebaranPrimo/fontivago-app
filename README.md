@@ -96,6 +96,14 @@ it first. To see which server the fountains came from, and any errors: `adb logc
 If you publish your own build, register your own application on OpenStreetMap (in your account settings, under "OAuth 2
 applications", with redirect URI `fontivago://osm`) and put its client ID in `OsmAuth.java`.
 
+### The watch test app
+
+An experimental app for round watches with Wear OS 4 or later: just the map with the three nearest fountains, which the
+watch downloads by itself, and a tap on a drop starts Google Maps on the watch, in cycling mode. It does not talk to the
+phone. To build it on its own: `./gradlew :wear:assembleDebug`. On the watch, switch on ADB debugging and wireless
+debugging in the developer options, then pair it with `adb pair` and `adb connect`, and install
+`wear/build/outputs/apk/debug/wear-debug.apk`.
+
 ## Translations
 
 The app's texts are in `android/app/src/main/res/values/strings.xml` (British English, used for any language without a
@@ -112,7 +120,9 @@ and are marked as such.
 
 ## How it is made
 
-Java, a single module and a single library: MapLibre.
+Java, two modules and a single library: MapLibre. `android/app` is the phone app; `android/wear` is the watch test app,
+which at build time takes from `app`, unchanged, the map, the drops, the fountain store, the calculations and the texts
+(the list is in `wear/build.gradle.kts`).
 
 | File in `android/app/src/main/java/it/marcopreti/fontivago/` | What it does |
 |---|---|
@@ -136,6 +146,11 @@ Java, a single module and a single library: MapLibre.
 | `Framing` | how much ground to show |
 | `Widget`, `SearchResult`, `WidgetSearchActivity` | the widget, the last search it shows, and the "Finding your location…" panel that repeats it after a tap |
 | `Texts`, `Ui` | how the code reads the texts; texts, buttons and sizes on screen |
+
+| File in `android/wear/src/main/java/it/marcopreti/fontivago/` | What it does |
+|---|---|
+| `WatchActivity` | the watch's only screen: location, framing, messages, starting Google Maps |
+| `WatchFraming` | how far to keep from the edge of the round screen so that the drops are seen whole |
 
 ## Licence
 
